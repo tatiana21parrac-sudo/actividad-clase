@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.vainilla {
+    text-align: center;
+    font-size: 50px;
+    padding: 15px;
+    background-color: antiquewhite;
+}
+
+.chocolate {
+    text-align: center;
+    background-color: cornflowerblue;
+    padding: 10px;
+    color: #fff;
+    margin: 0 5;
+    border-radius: 8px;
+}
+
+.limon {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    font-size: 20px;
+}
+
+.fresa {
+    display: flex;
+    justify-content: center;
+}
+
+.chicle {
+    background-color: cadetblue;
+    width: 1200px;
+    display: flex;
+    margin: auto;
+    justify-content: space-around;
+    padding: 20 0;
+}
+
+.lulo {
+    text-align: center;
+    margin: 200 0;
+    font-size: 200px;
+    margin-bottom: 0;
+}
+
+main {
+    padding-bottom: 200px;
+}
+
+.tarjeta {
+    background-color: darkslateblue;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.personaje {
+    width: 120px;
+    height: 120px;
+    border-radius: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.nombre {
+    color: #fff;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.nombre1 {
+    color: #fff;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.lucia {
+    background-image: url(../media/avatar1.png);
+}
+
+.maria {
+    background-image: url(../media/avatar2.png);
+}
+
+.claudia {
+    background-image: url(../media/avatar3.png);
+}
+
+.manuel {
+    background-image: url(../media/avatar4.png);
+}
+
+.alejandro {
+    background-image: url(../media/avatar5.png);
+}
+
+.santiago {
+    background-image: url(../media/avatar6.png);
+}
+
+footer {
+    background-color: #8e8e8e;
+}
+.inicio{
+    background-image: url(../media/hogar.png);
+    width: 50px;
+    height: 90px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 50px;
+
+}
+header{
+    display: flex;
+    background-color: antiquewhite;
+    justify-content: center;
+}
